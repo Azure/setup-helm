@@ -2,6 +2,13 @@
    "name": "setuphelm",
    "version": "5.1.0",
    "private": true,
+   "devEngines": {
+      "packageManager": {
+         "name": "npm",
+         "version": ">=11.10.0",
+         "onFail": "error"
+      }
+   },
    "description": "Setup helm",
    "author": "Anumita Shenoy",
    "license": "MIT",
