@@ -2,6 +2,13 @@
    "name": "setuphelm",
    "version": "5.1.0",
    "private": true,
+   "devEngines": {
+      "packageManager": {
+         "name": "npm",
+         "version": ">=11.10.0",
+         "onFail": "error"
+      }
+   },
    "description": "Setup helm",
    "author": "Anumita Shenoy",
    "license": "MIT",
@@ -25,7 +32,7 @@
       "prepare": "husky"
    },
    "devDependencies": {
-      "@types/node": "^26.6.12",
+      "@types/node": "^26.6.11",
       "esbuild": "^0.28",
       "husky": "^9.1.7",
       "prettier": "^3.10.2",
