@@ -16,7 +16,8 @@ Acceptable values are `latest` or any semantic version string such as `v4.3.1`. 
 Alternatively, the version can be read from a [`.tool-versions`](https://asdf-vm.com/manage/configuration.html) file (the format used by [asdf](https://asdf-vm.com/) and [mise](https://mise.jdx.dev/)) via the `version-file` input:
 
 ```yaml
-- uses: azure/setup-helm@v5.0.0
+- uses: actions/checkout@v4
+- uses: azure/setup-helm@v5.1.0
   with:
      version-file: .tool-versions
   id: install
