@@ -36,7 +36,7 @@
       "esbuild": "^0.28",
       "husky": "^9.1.7",
       "prettier": "^3.10.3",
-      "typescript": "^7.0.2",
+      "typescript": "^7.1.2",
       "vitest": "^5"
    }
 }
